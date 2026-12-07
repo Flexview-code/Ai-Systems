@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# dependencies and builds
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+__pycache__/
+.venv/
+
+# local data that must never be committed
+**/reference/private/
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
